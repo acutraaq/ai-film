@@ -75,79 +75,75 @@ this guide stays fully AI-generated per the original Master Shot Package.
 
 ## 1. Style Bible (append verbatim to every prompt below)
 
-### 1.1 Colour State Logic (adopted from Hybrid Narrative doc — applies across all NETWORK shots)
+**Updated 2026-08-10 — unified to a single mode tag project-wide.** NETWORK and LIVE-ACTION are
+retired as separate photographic registers. Every shot in the film — Prologue onward, human beats
+and AI-thread beats alike — now shares one continuous cinematographic language (the former NOLAN
+tag). The previous three-register system created a visible seam between "the real world" and "the
+AI thread"; this was working against, not for, the project's own locked commitment that AI presence
+must read as unmistakable — a wardrobe change in accent colour within one consistent film reads
+clearer than a jump between two different-looking productions. **Exception**: the Prologue (Shot 0)
+was already generated under the old cyan-forward era-blend logic and is approved — left as-is,
+flagged as a legacy visual register rather than retroactively reconciled (open item, see §11-style
+note at point of use if this needs revisiting later).
 
-- **Dormant / uncertain**: cool, dim white-blue — used ONLY for the ignition flicker's doubt moment
-  (Shot 1 composite overlay, pre-steady). Never appears anywhere else.
-- **Cyan-active**: strong, saturated cyan — the default state for every other NETWORK beat once the
-  thread has steadied: Shots 2, 3, 4, 9's dissolve, 22, 24, 25. Never white, silver, or grey once a
-  shot is in this state.
-- **Live-Action**: naturalistic warm-neutral Malaysian office/urban grade — never cyan-tinted except
-  where a NETWORK element is deliberately composited in (a monitor screen).
+### 1.1 Colour State Logic (single unified register — replaces the old NETWORK/LIVE-ACTION split)
 
-**Colour-matching note**: Live-action and NETWORK footage are two registers of the *same film* —
-grounded reality vs. the invisible thread beneath it — not two different productions cut together.
-Grade both together in one final pass rather than independently, so cuts between them feel
-intentional rather than mismatched.
+The whole film now shares one photographic grammar (§1.2 below). What changes shot-to-shot is only
+which accent colour occupies the "motivated practical source" slot in that grammar:
 
-**NETWORK mode tag** (Shots 2, 3, 4, 22, 24, 25 + the Shot 1/9 composite overlays):
-```
-Practical-scale digital cinematography, large-format sensor feel, visible fine natural film grain,
-no artificial digital sheen, no synthetic bloom. Wide anamorphic glass ~40mm-equivalent for scale/
-environment/reveal, tighter spherical ~50-85mm for intimate beats. Natural shallow depth of field,
-never tilt-shift. Deliberate weighted camera moves only, no floaty drone drift, no whip-pans.
-Near-monochrome deep navy-black base; strong saturated cyan is the sole motivated light source,
-reserved for the thread/network itself, never a colour wash. Nodes always brighter than connecting
-lines. Any thread/node system stays legible at all times, generous negative space, never a dense
-tangle. NEGATIVE: no RGB chromatic-aberration glitch aesthetic, no full-colour neon wash, no
-decorative lens flare, no soft dreamy bloom, no fisheye, no whip-pans, no floating camera drift, no
-synthetic/video-game light quality, no readable fabricated text/UI/logos, no dense tangled mass of
-lines at any scale.
-```
-**Note on the "LIVE-ACTION" label**: this is a style/mode tag, not a production method — every shot
-tagged LIVE-ACTION below is still 100% AI-generated (Cinema Studio Video / Seedance 2.0) using the
-synthetic Reference Elements in §2 (Employee A, Colleague B, The Office). No real actors, no real
-locations, no casting or consent paperwork required for these shots — that concern belongs only to
-the actual CDTO entrance at the live event (Shot 26), which is not a generated shot at all. Read
-"LIVE-ACTION" here as "naturalistic style," matching its counterpart "NETWORK."
+- **Default state (every shot without an active AI thread)**: warm amber is the motivated accent —
+  window light, desk lamps, golden-hour, interior practicals. This is the resting state of the whole
+  film, not a separate "live-action" look.
+- **Dormant / uncertain**: cool, dim white-blue accent — used ONLY for the ignition flicker's doubt
+  moment (Shot 1 composite overlay, pre-steady). Never appears anywhere else.
+- **Cyan-active**: strong, saturated cyan accent — reserved exclusively for the AI thread once
+  steadied: Shots 2, 3, 4, 9's dissolve, 22, 24, 25. This is the one deliberate exception to the
+  default warm-amber accent, and it must read as an exception — the AI thread is still the single
+  unmistakable beat the whole project is built to deliver, now made sharper by sitting inside an
+  otherwise-consistent film rather than a whole separate register. Never white, silver, or grey once
+  a shot is in this state. Nodes always brighter than connecting lines; any thread/node system stays
+  legible at all times, generous negative space, never a dense tangle.
 
-**LIVE-ACTION mode tag** (Shots 5, 6, 8, 9, 10, 12–20):
-```
-Practical-scale digital cinematography, large-format sensor feel, visible fine natural film grain,
-no artificial digital sheen, no plastic/glossy CGI quality. Wide anamorphic ~40mm-equivalent for
-environment, tighter spherical ~50-85mm for intimate/contact beats. Natural shallow depth of field.
-Deliberate weighted camera moves only, no floaty drift, no whip-pans, no handheld shake beyond a
-subtle stabilised operator character. Hard directional high-contrast single dominant light source
-per shot, deep natural falloff into true shadow, no soft shadowless ambient fill. Photoreal
-naturalistic warm-neutral Malaysian office/urban grade, believable skin tones and fabric texture,
-contrast-heavy but never crushing facial detail. No cyan tint bleeding in except a deliberately
-composited Network element (e.g. a monitor screen). Understated naturalistic performances only, no
-overacting, no theatrical gestures. NEGATIVE: no RGB glitch aesthetic, no neon wash, no decorative
-flare, no dreamy bloom, no fisheye, no whip-pans, no floating camera drift, no uncanny-valley facial
-artifacts, no malformed hands/fingers, no readable fabricated text/UI/logos/signage, no real named
-individuals.
-```
+**Colour-matching note**: because it's now one continuous photographic language rather than two
+productions cut together, grading is a single pass across the whole film — there is no longer a
+"live-action vs. NETWORK" seam to reconcile in the grade, only the accent-colour exception above.
 
-**NOLAN mode tag** (Shot 1 — tech-forward/hero-beat threshold shots, where a LIVE-ACTION scene tips
-into the AI thread. **2026-08-10**: formalized as a third register alongside NETWORK and LIVE-ACTION,
-after being improvised inline for Shot 1's skyline→arrival→ignition-setup sequence. Scope beyond
-Shot 1 (candidates: Shot 4 "The AI Moment," Shot 9 "Dah?" Exchange, Shots 24–25 CDTO Entrance) is
-still open — an explicit decision, not a default, before applying this tag elsewhere):
+### 1.2 NOLAN mode tag (project-wide — every shot)
 ```
 Practical-scale digital cinematography, large-format sensor feel, visible fine natural film grain,
 no artificial digital sheen, no plastic/glossy CGI quality. Anamorphic 2.39:1 character throughout,
 oval bokeh, horizontal flare only when motivated by a practical light source. Hard motivated key
 light from camera-left as the single dominant source, deep shadow falloff into true shadow, no soft
-shadowless ambient fill. Cool steel-blue ambient fill dominant in shadow zones; warm accent light
-restricted to the motivated practical source only (window, lamp, monitor glow once active).
-Desaturated teal-and-amber grade — cool blue-grey base, restrained warm amber only where direct
-practical light lands, never a full colour wash. Deliberate weighted camera moves only, no floaty
-drift, no whip-pans; static/locked-off holds on key resolve frames (e.g. a dormant screen, a held
-close-up). Physical camera weight, subtle grounded operator character where handheld. NEGATIVE: no
-RGB chromatic-aberration glitch aesthetic, no full-colour neon wash, no decorative flare beyond the
-one motivated source, no soft dreamy bloom, no fisheye, no floating camera drift, no synthetic/
-video-game light quality, no readable fabricated text/UI/logos, no crushed/clipped blacks losing all
-shadow detail.
+shadowless ambient fill. Cool steel-blue ambient fill dominant in shadow zones; the motivated accent
+light is warm amber by default (window, lamp, golden-hour) — EXCEPT in shots carrying an active AI
+thread, where the motivated accent is strong saturated cyan instead, per §1.1's Colour State Logic.
+Desaturated grade — cool blue-grey base throughout, restrained accent colour (amber or, in AI-thread
+shots, cyan) only where the motivated practical source lands, never a full colour wash. Deliberate
+weighted camera moves only, no floaty drift, no whip-pans; static/locked-off holds on key resolve
+frames (e.g. a dormant screen, a held close-up). Physical camera weight, subtle grounded operator
+character where handheld. Photoreal naturalistic skin tones and fabric texture where people are in
+frame, contrast-heavy but never crushing facial detail. In AI-thread shots: near-monochrome deep
+navy-black base with cyan as the sole motivated light source, thread/node system always legible,
+never a dense tangle. NEGATIVE: no RGB chromatic-aberration glitch aesthetic, no full-colour neon
+wash, no decorative flare beyond the one motivated source, no soft dreamy bloom, no fisheye, no
+floating camera drift, no synthetic/video-game light quality, no readable fabricated text/UI/logos,
+no crushed/clipped blacks losing all shadow detail, no uncanny-valley facial artifacts, no malformed
+hands/fingers, no real named individuals, no dense tangled mass of lines at any scale in AI-thread
+shots.
+```
+**Note on shot labels below**: many individual shot entries in §4 still carry their original
+"(NETWORK, ...)" or "(LIVE-ACTION, ...)" parenthetical from before this unification — read these as
+legacy category labels describing *content type* (an AI-thread beat vs. a human/office beat), not as
+a still-separate photographic register. All of them now use the single NOLAN tag above; the AI-thread
+ones simply trigger the cyan-accent exception in §1.1. A full label sweep of every shot heading is a
+housekeeping pass still pending — the canon rule is what's in §1.1/§1.2, not the old parenthetical
+text.
+
+**Note on production method** (retained from the old LIVE-ACTION framing, still applies to every
+human-beat shot): every shot involving Employee A, Colleague B, or generic characters is still 100%
+AI-generated (Cinema Studio Video / Seedance 2.0) using the synthetic Reference Elements in §2. No
+real actors, no real locations, no casting or consent paperwork required — that concern belongs only
+to the actual CDTO entrance at the live event (Shot 26), which is not a generated shot at all.
 ```
 
 ---
@@ -160,9 +156,9 @@ appear together in frame, which Soul can't do).
 
 | Element | Category | Prompt (Nano Banana Pro, 16:9, draft first) |
 |---|---|---|
-| **Employee A** | character | "Generic Malaysian office worker, female, late 20s–30s, professional-casual attire with no visible branding or logos, warm and expressive but entirely synthetic/non-identifiable features, three-quarter studio portrait, neutral grey backdrop, soft even studio light for clean reference use." + LIVE-ACTION tag |
-| **Colleague B** | character | "Generic Malaysian office worker, similar age range to a colleague, visibly distinct facial structure/build/hairstyle for two-shot clarity, same professional-casual wardrobe register, no branding, three-quarter studio portrait, neutral grey backdrop, soft even studio light." + LIVE-ACTION tag |
-| **The Office** | environment | Generate 2–3 separate angle references, save all under one Element: (a) "Modern unpretentious open-plan Malaysian office, entry/reception area, desks, natural window light, no visible branding or logos" (b) "...desk cluster with monitors, mid-morning light" (c) "...glass-partition meeting area, natural light" — all + LIVE-ACTION tag |
+| **Employee A** | character | "Generic Malaysian office worker, female, late 20s–30s, professional-casual attire with no visible branding or logos, warm and expressive but entirely synthetic/non-identifiable features, three-quarter studio portrait, neutral grey backdrop, soft even studio light for clean reference use." + NOLAN tag (default warm-amber accent) |
+| **Colleague B** | character | "Generic Malaysian office worker, similar age range to a colleague, visibly distinct facial structure/build/hairstyle for two-shot clarity, same professional-casual wardrobe register, no branding, three-quarter studio portrait, neutral grey backdrop, soft even studio light." + NOLAN tag (default warm-amber accent) |
+| **The Office** | environment | Generate 2–3 separate angle references, save all under one Element: (a) "Modern unpretentious open-plan Malaysian office, entry/reception area, desks, natural window light, no visible branding or logos" (b) "...desk cluster with monitors, mid-morning light" (c) "...glass-partition meeting area, natural light" — all + NOLAN tag (default warm-amber accent) |
 
 **Workflow**: `models_explore(type:'image')` → confirm `nano_banana_2` params → `generate_image` at
 draft res for each → review → `show_reference_elements(action='create', medias:[...])` once locked.
@@ -200,7 +196,7 @@ prompt):
 | 2015 | "Malaysian city skyline 2015, cooling toward blue-cyan, subtle digital network line overlay beginning to appear, grain" |
 | 2026 | "Malaysian city skyline dawn, full cyan digital network palette, circuit-line texture integrated into skyline silhouette, fine grain" |
 
-Each plate: NETWORK-mode tag, negatives: no readable text, no legible flag, no logos, no named
+Each plate: NOLAN tag (cyan-accent AI-thread exception), negatives: no readable text, no legible flag, no logos, no named
 landmarks, no "photorealistic archival footage" phrasing (copyright-trigger term to avoid).
 
 **3b. Motion assembly** (Cinema Studio Video — multi-shot/compound-action model, required for
@@ -217,7 +213,7 @@ gradually evolve into the cyan digital network palette across the decades.
 [Lighting] Glow/bloom must stay tightly constrained to any bright element edges — no light overflow
 bleeding across the frame; background remains genuinely dark between eras.
 [Ending] Settles on the 2026 plate, then cuts to 2s silent black.
-+ NETWORK style tag
++ NOLAN tag (cyan-accent AI-thread exception)
 [Negatives] No readable numerals rendered by the model (composited separately), no chanting/crowd
 audio baked in, no named flag, no named landmark, no "archival footage" phrasing.
 ```
@@ -276,13 +272,13 @@ glow. Locks the exact geometry the thread will trace across.
 itself across — not neon, not decorative. It flickers once, nearly fails to complete (dormant cool
 white-blue, per Colour State Logic §1.1), then steadies and holds as a clean restrained cyan line. No
 bloom spreading beyond the line itself.
-Model: Nano Banana Pro (still) → animate short clip, or Cinema Studio Video short clip. NETWORK tag,
+Model: Nano Banana Pro (still) → animate short clip, or Cinema Studio Video short clip. NOLAN tag (cyan-accent AI-thread exception),
 with the dormant-state exception noted above.
 **[COORDINATION NOTE]** Do not generate this until Shot 1c's plate is generated/approved and its
 exact monitor angle + desk lighting are known — this element must composite seamlessly onto that
 specific plate, not a generic screen.
 
-### Shot 2 — Cable → Fibre (orig Shot 3) (NETWORK, 6s)
+### Shot 2 — Cable → Fibre (orig Shot 3) (NOLAN — AI-thread beat, 6s)
 ```
 The ignited cyan thread travels through a deep black void, continuously morphing — first a taut
 cable-like line, then refining into a finer, faster fibre-optic pulse. Single continuous tracking
@@ -292,7 +288,7 @@ the thread only, never full-frame streak.
 ```
 Model: Cinema Studio Video or Seedance 2.0. Elements: none.
 
-### Shot 3 — Diagram → Data (orig Shot 4) (NETWORK, 6s)
+### Shot 3 — Diagram → Data (orig Shot 4) (NOLAN — AI-thread beat, 6s)
 ```
 Continuous push-through move matched to Shot 2's momentum, 40mm-equivalent. The thread arrives at
 and briefly traces an abstract cloud-architecture diagram — simple geometric nodes and lines,
@@ -301,7 +297,7 @@ thread of denser, faster data-light. Deep black void. Vivid saturated cyan.
 ```
 Model: same as Shot 2 for lens/grade match. Elements: none.
 
-### Shot 4 — The AI Moment (orig Shot 5) (NETWORK, 7s — hero beat, keep isolated)
+### Shot 4 — The AI Moment (orig Shot 5) (NOLAN — AI-thread beat, 7s — hero beat, keep isolated)
 **[START FRAME PROMPT]** A single still: one saturated cyan thread travelling through a deep
 true-black void, just arriving at a fixed point in frame, generous negative space around it, fine
 anamorphic grain, deep crushed blacks, no bloom beyond the thread itself. Locks the entry point and
@@ -331,7 +327,7 @@ generating 5–6, frame the file-pass and screen-share moments with a clean grap
 arm, a monitor edge, a folder's edge) roughly where the preceding NETWORK shot's thread exits frame,
 so the editor has a genuine match-cut option rather than a hard cut.
 
-### Shot 5 — Handoff A: File Pass + Screen Share (orig Shot 6) (LIVE-ACTION, 9s)
+### Shot 5 — Handoff A: File Pass + Screen Share (orig Shot 6) (NOLAN — human beat, 9s)
 ```
 One continuous stabilised tracking shot, eye-level, 40mm-equivalent, moving between two adjoining
 desk clusters in The Office, no cuts. Colleague B and one fresh generic character at adjoining desks:
@@ -341,7 +337,7 @@ light. Always at least two people visible together, no readable text on any scre
 ```
 Model: Cinema Studio Video / Seedance 2.0. Elements: The Office, Colleague B (+ one fresh generic).
 
-### Shot 6 — Handoff B: Glass Notes + Catch + Smile (orig Shot 7) (LIVE-ACTION, 9s)
+### Shot 6 — Handoff B: Glass Notes + Catch + Smile (orig Shot 7) (NOLAN — human beat, 9s)
 ```
 One continuous take, camera drifting past a glass partition at eye-level (50mm-equivalent) then
 settling into a medium close-up on a second person. A generic employee writes/annotates on the glass
@@ -351,7 +347,7 @@ a small genuine satisfied smile. Style Bible daytime office light matching Shot 
 ```
 Model: same as Shot 5. Elements: The Office, one to two fresh generic characters.
 
-### Shot 8 — The Grind (orig Shot 9) (LIVE-ACTION, 15s)
+### Shot 8 — The Grind (orig Shot 9) (NOLAN — human beat, 15s)
 
 **⚠ Sits exactly at the ~15s ceiling with compound action (main take + 2–3 integrated insert cuts) —
 same risk profile as Shot 22's 14s, which got split. This is a single continuous performance beat, so
@@ -369,7 +365,7 @@ Model: Cinema Studio Video (needs the integrated insert-cut behaviour). Elements
 no insert cuts, ~10s — and 8b — the 2–3 screen insert cuts, generated and/or composited separately,
 ~5s, cut into 8a in the edit rather than baked into one render.
 
-### Shot 9 — "Dah?" Exchange (orig Shot 10) (LIVE-ACTION + Network overlay, 11s)
+### Shot 9 — "Dah?" Exchange (orig Shot 10) (NOLAN — human beat + cyan-accent AI overlay, 11s)
 
 **UPDATED — now carries spoken dialogue** (source-script beat, called the strongest moment in
 either version). Since AI-generated lip-sync is a known high-risk failure mode, build this as a
@@ -413,7 +409,7 @@ lighting, same lens character and grain as the plate, no dissolve yet. Locks the
 and framing the ribbon dissolve will clear.
 **[Animation]** Medium close-up on the monitor, static, matched screen angle — stack of repetitive
 on-screen elements dissolves into flowing cyan ribbon energy, particles briefly hold the shape of
-what's clearing before dispersing to a single clean completed screen state. NETWORK tag (cyan-active
+what's clearing before dispersing to a single clean completed screen state. NOLAN tag (cyan-accent AI-thread exception, cyan-active
 state — nothing here is "dying," it's resolving, so no dormant state needed), ribbon-in-motion
 language consistent with Shot 4.
 **[Negatives]** No AI-generated readable UI text — any on-screen text/interface visible before or
@@ -421,7 +417,7 @@ after the dissolve should be the live-action plate's own real screen content, no
 **[COORDINATION NOTE]** Do not generate until Shot 9's live-action plate is shot/approved and its
 exact screen angle + lighting are known.
 
-### Shot 10 — Reclaimed Time (orig Shot 11) (LIVE-ACTION, 13s)
+### Shot 10 — Reclaimed Time (orig Shot 11) (NOLAN — human beat, 13s)
 ```
 One combined stabilised tracking take, eye-level, 40mm-equivalent, through a slightly more relaxed
 corner of The Office. Employee A, Colleague B, plus fresh generic characters collaborating — pointing
@@ -431,7 +427,7 @@ whiteboard text.
 ```
 Model: Cinema Studio Video / Seedance 2.0. Elements: Employee A, Colleague B, The Office, fresh generic characters.
 
-### Shots 12–17 — Kesejahteraan Vignettes (orig Shots 13–18) (LIVE-ACTION, 5s each, no saved Elements needed)
+### Shots 12–17 — Kesejahteraan Vignettes (orig Shots 13–18) (NOLAN — human beat, 5s each, no saved Elements needed)
 
 | # | Prompt core | Camera |
 |---|---|---|
@@ -442,10 +438,10 @@ Model: Cinema Studio Video / Seedance 2.0. Elements: Employee A, Colleague B, Th
 | 17 | Older generic employee mentoring a younger one, warm and attentive, office/casual setting. | Medium shot, eye-level, 50mm |
 | 18 | Generic young Malaysian looking out at a KL-style skyline with quiet optimism, generic skyline only, no specific landmark emphasised. | Medium-wide, static, low eye-level, 35mm, skyline visible beyond |
 
-All six: LIVE-ACTION tag, no fabricated readable text anywhere. Model: Seedance 2.0 or Cinema Studio
+All six: NOLAN tag (default warm-amber accent), no fabricated readable text anywhere. Model: Seedance 2.0 or Cinema Studio
 Video (single-beat shots, no continuity element needed — batch all 6 together as independent items).
 
-### Shot 18 — Real DTD Metric (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement) (LIVE-ACTION, ~5s)
+### Shot 18 — Real DTD Metric (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement) (NOLAN — human beat, ~5s)
 
 Same digit-accuracy discipline as the Prologue: never trust a model-rendered number for a real
 figure. Generate the context plate only; composite the actual metric in post.
@@ -460,7 +456,7 @@ Model: Cinema Studio Video / Seedance 2.0. Elements: Employee A or a fresh gener
 into the display in post (After Effects) — do not render any numeral or label as part of this
 generation.
 
-### Shot 19 — Menara KWSP Aerial Dawn (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement, exclusive to this act) (LIVE-ACTION, ~6s)
+### Shot 19 — Menara KWSP Aerial Dawn (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement, exclusive to this act) (NOLAN — human beat, ~6s)
 
 A specific, real, identifiable landmark — do not prompt it from text description alone.
 ```
@@ -475,7 +471,7 @@ building reads accurately.
 **[COORDINATION NOTE]** This shot only ever appears here — CLAUDE.md explicitly locks it out of the
 Prologue.
 
-### Shot 20 — Hibiscus Bloom (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement) (LIVE-ACTION, ~4s)
+### Shot 20 — Hibiscus Bloom (NEW — closes a CLAUDE.md §2.1 locked Act 3 requirement) (NOLAN — human beat, ~4s)
 ```
 Macro close-up on a red hibiscus in full bloom, petals gently moving in a light breeze, soft natural
 daylight, shallow depth of field, warm naturalistic colour.
@@ -483,7 +479,7 @@ daylight, shallow depth of field, warm naturalistic colour.
 Model: Cinema Studio Video / Seedance 2.0. Elements: none.
 **[Negatives]** no literal flag imagery, no named-landmark background, no fabricated text.
 
-### Shot 22 — The Reveal: Songket Weave (orig Shot 20) (NETWORK, 14s)
+### Shot 22 — The Reveal: Songket Weave (orig Shot 20) (NOLAN — AI-thread beat, 14s)
 
 **⚠ At 14s this rides the ~15s single-generation ceiling with almost no margin, on a continuous
 camera move — the highest-risk shot type for mid-take degradation. Build as 3 chained sub-shots
@@ -521,7 +517,7 @@ the frame the audience settles on longest.
 Model: Cinema Studio Video for all three sub-shots (continuous camera move + progressive weave).
 Elements: none.
 
-### Shots 24–25 — Entrance Build + Hold Loop (orig Shots 22–23) (NETWORK) — RESTRUCTURED
+### Shots 24–25 — Entrance Build + Hold Loop (orig Shots 22–23) (NOLAN — AI-thread beat) — RESTRUCTURED
 
 **Original two-shot design (fixed build → fixed-length loop) is fragile**: if the CDTO's actual walk
 runs longer than the loop covers, the fixed shot either has to repeat with a visible seam or run
@@ -643,4 +639,6 @@ continuous idea scaling in intensity, not separate sound design per shot:
 - Drafts at 720p first; only upscale approved survivors.
 - Lock a single project frame rate before any generation or shoot begins — mixed frame rates
   produce conversion artifacts at cut points that are painful to fix in the edit.
-- Grade live-action and NETWORK material together in one final colour pass, not independently.
+- **Updated 2026-08-10**: with NOLAN unified project-wide (§1), there's no longer a live-action/
+  NETWORK seam to reconcile — one continuous grading pass across the whole film, with the cyan accent
+  exception (§1.1) applied only to AI-thread shots within that single pass.
