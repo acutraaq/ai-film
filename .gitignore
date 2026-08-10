@@ -1,0 +1,5 @@
+.claude/settings.local.json
+~$*.docx
+~$*.doc
+Thumbs.db
+.DS_Store
