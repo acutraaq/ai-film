@@ -604,6 +604,21 @@ confirm whether the operator advances text cues via a simple manual trigger or a
 
 ## 6. Audio Motif Consistency (project-wide throughline)
 
+**Updated 2026-08-10 — native video audio is a real BGM risk, not just a prompt issue.** Seedance
+2.0/Mini defaults `generate_audio: true`; Kling 3.0 defaults `sound: 'on'`. Both bundle whatever
+audio the model invents — often including music — into one native track with no way to keep ambience
+while excluding music from that same generation. A "no music" prompt negative alone does not
+reliably override this: **the parameter itself must be set explicitly on every video call**
+(`generate_audio: false` / `sound: 'off'`), not left to default. See §7.
+
+**Ambience is always a separate, deliberate generation — never the video model's bundled audio.**
+Nature sound, city ambience, and room tone are welcome throughout the film (e.g. Shot 1a's pre-dawn
+skyline, Shot 1b/1c's quiet office, the Kesejahteraan vignettes' varied settings) but must come from
+a dedicated `generate_audio` call with an explicit ambience-only prompt (e.g. "soft city ambience,
+distant traffic hum, birdsong, no music, no melody, no rhythmic elements, no score") or a licensed
+SFX library — never from letting a video model's native audio through unreviewed. This gives control
+over exactly which ambience plays under each shot instead of accepting whatever the model bundled.
+
 The pulse-tone motif is the film's sonic throughline across every AI beat — treat it as one
 continuous idea scaling in intensity, not separate sound design per shot:
 - **Shot 1 ignition**: small and uncertain — matches the dormant/flicker colour state.
@@ -611,7 +626,8 @@ continuous idea scaling in intensity, not separate sound design per shot:
 - **Shot 9 dissolve**: clean and satisfying — resolution, not distress.
 - **Shot 22 (Reveal weave)**: drops to near-silence.
 - **Shots 24–25 (Entrance)**: builds to its fullest scale, timed to the CDTO's walk.
-- No music or score at any point, including the entrance — sound design only.
+- **No music or score at any point in the entire film, including the entrance** — ambience and the
+  pulse-tone motif only. This applies project-wide, not shot-by-shot.
 - Live-action ambient sound should be recorded/mixed under the AI beats' sound design as one
   continuous soundscape, not swapped out where the two meet.
 
@@ -619,6 +635,9 @@ continuous idea scaling in intensity, not separate sound design per shot:
 
 - `models_explore` to confirm current model IDs/params — do not assume `cinematic_studio_3_0` etc.
   are still named that.
+- **Set native audio off explicitly on every video generation call** — `generate_audio: false`
+  (Seedance 2.0/Mini) or `sound: 'off'` (Kling 3.0) — do not rely on prompt negatives alone; this is
+  a parameter, not a prompt instruction, and defaults to *on* for both models (§6).
 - `get_cost: true` on every batch, report total credits, wait for go-ahead.
 - Aspect ratio `16:9` explicit on every call.
 - Drafts at 720p first; only upscale approved survivors.
