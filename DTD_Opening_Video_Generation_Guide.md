@@ -111,7 +111,7 @@ locations, no casting or consent paperwork required for these shots — that con
 the actual CDTO entrance at the live event (Shot 26), which is not a generated shot at all. Read
 "LIVE-ACTION" here as "naturalistic style," matching its counterpart "NETWORK."
 
-**LIVE-ACTION mode tag** (Shots 1, 5, 6, 8, 9, 10, 12–20):
+**LIVE-ACTION mode tag** (Shots 5, 6, 8, 9, 10, 12–20):
 ```
 Practical-scale digital cinematography, large-format sensor feel, visible fine natural film grain,
 no artificial digital sheen, no plastic/glossy CGI quality. Wide anamorphic ~40mm-equivalent for
@@ -126,6 +126,28 @@ overacting, no theatrical gestures. NEGATIVE: no RGB glitch aesthetic, no neon w
 flare, no dreamy bloom, no fisheye, no whip-pans, no floating camera drift, no uncanny-valley facial
 artifacts, no malformed hands/fingers, no readable fabricated text/UI/logos/signage, no real named
 individuals.
+```
+
+**NOLAN mode tag** (Shot 1 — tech-forward/hero-beat threshold shots, where a LIVE-ACTION scene tips
+into the AI thread. **2026-08-10**: formalized as a third register alongside NETWORK and LIVE-ACTION,
+after being improvised inline for Shot 1's skyline→arrival→ignition-setup sequence. Scope beyond
+Shot 1 (candidates: Shot 4 "The AI Moment," Shot 9 "Dah?" Exchange, Shots 24–25 CDTO Entrance) is
+still open — an explicit decision, not a default, before applying this tag elsewhere):
+```
+Practical-scale digital cinematography, large-format sensor feel, visible fine natural film grain,
+no artificial digital sheen, no plastic/glossy CGI quality. Anamorphic 2.39:1 character throughout,
+oval bokeh, horizontal flare only when motivated by a practical light source. Hard motivated key
+light from camera-left as the single dominant source, deep shadow falloff into true shadow, no soft
+shadowless ambient fill. Cool steel-blue ambient fill dominant in shadow zones; warm accent light
+restricted to the motivated practical source only (window, lamp, monitor glow once active).
+Desaturated teal-and-amber grade — cool blue-grey base, restrained warm amber only where direct
+practical light lands, never a full colour wash. Deliberate weighted camera moves only, no floaty
+drift, no whip-pans; static/locked-off holds on key resolve frames (e.g. a dormant screen, a held
+close-up). Physical camera weight, subtle grounded operator character where handheld. NEGATIVE: no
+RGB chromatic-aberration glitch aesthetic, no full-colour neon wash, no decorative flare beyond the
+one motivated source, no soft dreamy bloom, no fisheye, no floating camera drift, no synthetic/
+video-game light quality, no readable fabricated text/UI/logos, no crushed/clipped blacks losing all
+shadow detail.
 ```
 
 ---
@@ -215,14 +237,19 @@ live-venue cue sheet, not a generated shot)
 Each entry: **Prompt** (ready to paste after selecting model) → **Model** → **Assets/Elements used**.
 All follow Style Bible mode tag from Section 1; append the matching tag to every prompt below.
 
-### Shot 1 — Office & Ignition (orig Shot 2) (LIVE-ACTION, 17s total) — ⚠ EXCEEDS THE ~15s CEILING, BUILD AS 3 CHAINED SUB-SHOTS
+### Shot 1 — Office & Ignition (orig Shot 2) (NOLAN, 17s total) — ⚠ EXCEEDS THE ~15s CEILING, BUILD AS 3 CHAINED SUB-SHOTS
 
 **At 17s in one continuous render this exceeds the ~15s single-generation ceiling applied everywhere
 else in this doc.** It was already conceived as a three-part sequence — split it into 3 chained
 generations instead of one, same discipline as Shot 22 and Shots 24–25.
 
+**Updated 2026-08-10**: reassigned from LIVE-ACTION to the new NOLAN mode tag (§1) — this shot is
+the film's first threshold beat (ordinary office morning tipping into the AI thread at ignition), and
+the harder-contrast, cooler-graded NOLAN language fits that better than standard LIVE-ACTION
+naturalism. All three sub-shots below use NOLAN, not LIVE-ACTION.
+
 **[Shot 1a — Skyline, ~4s]** Wide static/slow-drift low angle on a KL-style skyline silhouette at
-dawn, soft natural pre-dawn light. LIVE-ACTION tag. Ends settling toward frame-left/centre, ready to
+dawn, soft natural pre-dawn light. NOLAN tag. Ends settling toward frame-left/centre, ready to
 match-cut or hard-cut into the office entrance. Elements: The Office (establishing angle).
 
 **[Shot 1b — Arrival, ~7s]** Start frame: last frame of 1a, or a clean cut if the skyline doesn't
